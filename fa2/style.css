@@ -1,0 +1,34 @@
+body {
+        background-image: url(images.jpg);
+        background-repeat: no-repeat;
+        background-position: center ;
+        background-attachment: fixed;
+        background-size: cover;
+    }
+   
+   
+    h1 {
+        border-style: dotted;
+        color: black;
+        text-align: center;
+        border-color: blue;
+        border-width: 2px ;
+        padding: 10px 15px 10px 15px;
+        width: 250px;
+
+
+        background-color: antiquewhite;
+        font-family: 'Times New Roman';
+    }
+
+
+    p {
+        border-style: dotted dashed solid double;
+        color: black;
+        text-align: justify; font-weight: bold; font-style: italic;
+        border-width: 3px;
+        width: 500px;
+        padding: 20px;
+        background-color: paleturquoise;
+    }
+
